@@ -3,6 +3,7 @@ import '../../constants/app_colors.dart';
 import '../auth/login_screen.dart';
 import '../connect/connect_socials_screen.dart';
 import '../settings/settings_screen.dart';
+import '../subscription/subscription_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -180,6 +181,19 @@ class ProfileScreen extends StatelessWidget {
                       title: 'ความเป็นส่วนตัวและความปลอดภัย',
                       subtitle: 'จัดการความเป็นส่วนตัว',
                       onTap: () {},
+                    ),
+                    _MenuItem(
+                      icon: Icons.subscriptions,
+                      title: 'การสมัครสมาชิก',
+                      subtitle: 'จัดการแผนการสมัครสมาชิกของคุณ',
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const SubscriptionScreen(),
+                          ),
+                        );
+                      },
                     ),
 
                     const SizedBox(height: 24),
